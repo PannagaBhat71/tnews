@@ -16,7 +16,7 @@ def get_news(query,category):
             "language": "en",
             "category": category,
             "from_date": "2026-11-27",
-            "to_date": "2026-11-30",
+            "to_date": "2026-12-27",
         }
         response = requests.get(base_url,params=params,timeout=10)
 
