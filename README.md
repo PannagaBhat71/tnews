@@ -35,6 +35,12 @@ A simple Python command-line application that fetches and displays news headline
    python app.py
    ```
 
+## How It Works
+
+When you run the application, a menu is displayed. If you press `1`, it asks for a search query and a category, fetches the latest matching article from the API, and prints its headline and description. Press `2` to exit.
+
+![tnews CLI output](screenshot.png)
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
