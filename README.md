@@ -9,9 +9,22 @@ A simple Python command-line application that fetches and displays news headline
 - **API Integration File:** `app.py`
 - **API Key Storage:** `.env` (stored as `NEWSDATA_API_KEY`)
 
+## Dependencies
+
+Listed in `requirements.txt`:
+
+- `requests` — sends HTTP GET requests to the NewsData.io API and receives the JSON response.
+- `python-dotenv` — loads the `NEWSDATA_API_KEY` from the `.env` file into environment variables so the key stays out of the source code.
+
 ## Setup and Run
 
-1. Create and activate a virtual environment:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/PannagaBhat71/tnews.git
+   cd tnews
+   ```
+
+2. Create and activate a virtual environment:
    ```bash
    python -m venv .venv
    # Windows
@@ -20,17 +33,17 @@ A simple Python command-line application that fetches and displays news headline
    source .venv/bin/activate
    ```
 
-2. Install dependencies:
+3. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Create a `.env` file in the project root and add your API key:
+4. Create a `.env` file in the project root and add your API key:
    ```env
    NEWSDATA_API_KEY=your_api_key_here
    ```
 
-4. Run the application:
+5. Run the application:
    ```bash
    python app.py
    ```
